@@ -230,7 +230,7 @@ try {
         permitted_axioms: ["propext", "Classical.choice", "Quot.sound"]
       }
     },
-    license: "CC-BY-SA-4.0",
+    license: "CC-BY-NC-SA-4.0",
     provenance: "human",
     reviewed_by: ["Marco Razzano"]
   };

@@ -17,13 +17,13 @@
   "symbolic": "p² = 2q²  ⇒  v₂(p²) = v₂(2q²)  ⇒  2·v₂(p) = 2·v₂(q) + 1  ⇒  ⊥",
   "lean": {
     "code": "import Mathlib.Data.Nat.PrimeFin\n\n/-- In ℕ, due doppi non possono differire di 1: 2 * a ≠ 2 * b + 1. -/\ntheorem two_adic_parity_contradiction (a b : ℕ) : 2 * a ≠ 2 * b + 1 := by\n  omega",
-    "status": "compiled",
+    "status": "unverified",
     "mathlib_version": "v4.15.0",
     "mathlib_name": "Nat.Prime.irrational_sqrt",
     "lean_file": "lean/Mathema/NumberTheory/Sqrt2.lean",
-    "verified_at": "2026-10-26T18:53:06.543Z",
+    "verified_at": null,
     "hash": "148ed0ef4956e88a73f48c38509931c54b3d8d5fee6f077c905dfa0a71a635c4",
-    "file_hash": "cad3f50d8de2c494c8851bc5a8a917d07f38837599ce492d73a52c80de54e17f"
+    "file_hash": "07866c6a4863be7ad822ceccf7eeb003db6d4ae69761f2b763cbfc853ad43ea0"
   },
   "deps": [
     {
@@ -65,7 +65,7 @@
         "lean_file": "lean/Mathema/NumberTheory/Sqrt2.lean",
         "verified_at": null,
         "hash": "2891fe21738c116a8da21425a38bc1299609fb738ae3f6f417057f4fad19560b",
-        "file_hash": "cad3f50d8de2c494c8851bc5a8a917d07f38837599ce492d73a52c80de54e17f"
+        "file_hash": "07866c6a4863be7ad822ceccf7eeb003db6d4ae69761f2b763cbfc853ad43ea0"
       },
       "deps": [
         {
@@ -101,13 +101,13 @@
       "symbolic": "∀ a, b ∈ ℕ : 2a ≠ 2b + 1",
       "lean": {
         "code": "example (a b : ℕ) : 2 * a ≠ 2 * b + 1 := by omega",
-        "status": "compiled",
+        "status": "unverified",
         "mathlib_version": "v4.15.0",
         "mathlib_name": "Nat.even_iff_not_odd",
         "lean_file": "lean/Mathema/NumberTheory/Sqrt2.lean",
-        "verified_at": "2026-10-26T18:53:06.543Z",
+        "verified_at": null,
         "hash": "56aa57ae1e36af4932d7e7f78648b0f627cb0e9ef81361b969274fa372dbcd50",
-        "file_hash": "cad3f50d8de2c494c8851bc5a8a917d07f38837599ce492d73a52c80de54e17f"
+        "file_hash": "07866c6a4863be7ad822ceccf7eeb003db6d4ae69761f2b763cbfc853ad43ea0"
       },
       "deps": [
         {
@@ -140,7 +140,7 @@
             "lean_file": "lean/Mathema/NumberTheory/Sqrt2.lean",
             "verified_at": null,
             "hash": "39c774dd2d41dbfb8c30bf1217a755025e6605e69c1494789ef9ae8ee64797c4",
-            "file_hash": "cad3f50d8de2c494c8851bc5a8a917d07f38837599ce492d73a52c80de54e17f"
+            "file_hash": "07866c6a4863be7ad822ceccf7eeb003db6d4ae69761f2b763cbfc853ad43ea0"
           },
           "deps": [
             {
@@ -186,13 +186,13 @@
       "symbolic": "¬(∃ p, q ∈ ℕ₊, p² = 2q²)  ⇒  √2 ∉ ℚ",
       "lean": {
         "code": "theorem sqrt2_irrational_via_prime : Irrational (Real.sqrt 2) := by\n  simpa using Nat.Prime.irrational_sqrt Nat.prime_two",
-        "status": "compiled",
+        "status": "unverified",
         "mathlib_version": "v4.15.0",
         "mathlib_name": "Nat.Prime.irrational_sqrt",
         "lean_file": "lean/Mathema/NumberTheory/Sqrt2.lean",
-        "verified_at": "2026-10-26T18:53:06.543Z",
+        "verified_at": null,
         "hash": "c7c623d5de4cfdc75151172531cf60a2b44d50d88325104765bfbcfd2b8ed6cb",
-        "file_hash": "cad3f50d8de2c494c8851bc5a8a917d07f38837599ce492d73a52c80de54e17f"
+        "file_hash": "07866c6a4863be7ad822ceccf7eeb003db6d4ae69761f2b763cbfc853ad43ea0"
       },
       "deps": [
         {
@@ -228,11 +228,11 @@
   "sources": [
     {
       "title": "G. H. Hardy & E. M. Wright, An Introduction to the Theory of Numbers",
-      "citation": "Cap. 4, Teorema 43 — parafrasi originale compatibile CC-BY-SA-4.0",
-      "license_note": "Parafrasi originale CC-BY-SA-4.0"
+      "citation": "Cap. 4, Teorema 43 — parafrasi originale compatibile CC-BY-NC-SA-4.0",
+      "license_note": "Parafrasi originale CC-BY-NC-SA-4.0"
     }
   ],
-  "license": "CC-BY-SA-4.0",
+  "license": "CC-BY-NC-SA-4.0",
   "provenance": "human",
   "reviewed_by": [
     "Marco Razzano"

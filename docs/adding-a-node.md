@@ -47,7 +47,7 @@ Ogni nodo deve includere tutti i **17 campi radice obbligatori** previsti da `sc
 | `attachments` | `object[]` | **Invariante I5**: Almeno 1 allegato grafico (`kind`: `"svg"`, `"plot2d"` o `"scene3d"`). |
 | `sources` | `object[]` | Almeno 1 fonte bibliografica o formale con `title`, `citation` e `license_note`. |
 | `formalization_yaml` | `object` | Metadati standard ecosistema/Palomar con `project`, `msc`, `target_theorem` e `comparator_setup` (`lean_toolchain`, `mathlib_rev`, `permitted_axioms`). |
-| `license` | `string` | `"CC-BY-SA-4.0"` oppure `"Apache-2.0"`. |
+| `license` | `string` | `"CC-BY-NC-SA-4.0"` oppure `"PolyForm-Noncommercial-1.0.0"`. |
 | `provenance` | `string` | `"human"`, `"ai-assisted"` oppure `"imported"`. |
 | `reviewed_by` | `string[]` | Almeno un revisore umano (es. `["Marco Razzano"]`). |
 
@@ -142,7 +142,7 @@ Ogni nodo deve includere tutti i **17 campi radice obbligatori** previsti da `sc
       ]
     }
   },
-  "license": "CC-BY-SA-4.0",
+  "license": "CC-BY-NC-SA-4.0",
   "provenance": "human",
   "reviewed_by": [
     "Marco Razzano"

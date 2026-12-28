@@ -25,7 +25,7 @@ const EXPECTED_TEN_LANGS = ["it", "en", "es", "fr", "de", "pt", "ar", "zh", "hi"
  * Fase C / Invariante I1: Hash SHA-256 congelato di schema/node.schema.json.
  * Qualsiasi modifica allo schema senza aggiornare il contratto rompe l'Invariante I1.
  */
-const FROZEN_NODE_SCHEMA_HASH = "24fe84c90f9a05c985dd0f9353f4cf036439e8e783d36feddddc1cfff5e4f162";
+const FROZEN_NODE_SCHEMA_HASH = "85970809ed699dd2a4e73e1bb94225d2bbec91ddf25e92cee381d1e0406db9e5";
 
 function sha256(text) {
   return crypto.createHash("sha256").update(String(text ?? ""), "utf8").digest("hex");

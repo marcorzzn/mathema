@@ -1,6 +1,6 @@
 {
   "version": "MSC2020",
-  "source": "American Mathematical Society & zbMATH Open (CC-BY-SA-4.0)",
+  "source": "Mathematical Reviews & zbMATH Open, https://msc2020.org/ (CC-BY-NC-SA-4.0)",
   "extension_policy": "I codici a 2 cifre (00..97, indicati anche come 00-XX..97-XX), a 3 caratteri (es. 11A, 11J) e a 5 caratteri (es. 11A41, 11A51, 11J72) seguono fedelmente la Mathematics Subject Classification 2020 (MSC2020) ufficiale. I codici con punto decimale (es. 11J72.1, 11J72.1.2, 11J72.1.2.a) sono un'estensione gerarchica propria di Mathema e non fanno parte dello standard MSC2020.",
   "disciplines": [
     { "code": "00", "official": "00-XX", "title": { "en": "General and overarching topics; collections", "it": "Argomenti generali e trasversali; collezioni", "es": "Temas generales y transversales", "ar": "مواضيع عامة وشاملة" } },

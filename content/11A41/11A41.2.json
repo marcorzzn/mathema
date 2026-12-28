@@ -17,13 +17,13 @@
   "symbolic": "Fₙ := 2^(2ⁿ) + 1  ⇒  (∀ m < n, Fₘ ∣ Fₙ - 2)  ⇒  gcd(Fₘ, Fₙ) = 1  ⇒  #{pₙ : Prime(pₙ) ∧ pₙ ∣ Fₙ} = ∞",
   "lean": {
     "code": "def fermatNumber (n : ℕ) : ℕ := 2 ^ (2 ^ n) + 1\n\ntheorem fermatNumber_step_identity (n : ℕ) :\n    (fermatNumber n - 1) ^ 2 + 1 = fermatNumber (n + 1) := by\n  simp [fermatNumber, ← pow_mul, pow_succ]",
-    "status": "compiled",
+    "status": "unverified",
     "mathlib_version": "v4.15.0",
     "mathlib_name": "none",
     "lean_file": "lean/Mathema/NumberTheory/InfinitudePrimes.lean",
-    "verified_at": "2026-10-26T18:53:06.543Z",
+    "verified_at": null,
     "hash": "b1d705e0b8a9a72a5cf7b2b1453c4255b7c442cdb7cfd391d8068e25d65d7a6a",
-    "file_hash": "c433299c5164cdf2d59d2750afa3ca7db4e75934264c45aaa54f50964901ec44"
+    "file_hash": "be61ad1a3a9385a40468dd60534948ccc9353a6e82a086e91bc48b7f8958ffcf"
   },
   "deps": [
     {
@@ -59,13 +59,13 @@
       "symbolic": "(2^(2ⁿ) - 1)(2^(2ⁿ) + 1) = 2^(2^(n+1)) - 1 = F_{n+1} - 2",
       "lean": {
         "code": "theorem fermat_diff_squares (x : ℤ) : (x - 1) * (x + 1) = x ^ 2 - 1 := by ring",
-        "status": "compiled",
+        "status": "unverified",
         "mathlib_version": "v4.15.0",
         "mathlib_name": "sq_sub_sq",
         "lean_file": "lean/Mathema/NumberTheory/InfinitudePrimes.lean",
-        "verified_at": "2026-10-26T18:53:06.543Z",
+        "verified_at": null,
         "hash": "9ce18749219743a38528eea74c2ab5972fa9e259db4906417e5fbde12d2cb611",
-        "file_hash": "c433299c5164cdf2d59d2750afa3ca7db4e75934264c45aaa54f50964901ec44"
+        "file_hash": "be61ad1a3a9385a40468dd60534948ccc9353a6e82a086e91bc48b7f8958ffcf"
       },
       "deps": [],
       "missing": [
@@ -101,7 +101,7 @@
         "lean_file": "lean/Mathema/NumberTheory/InfinitudePrimes.lean",
         "verified_at": null,
         "hash": "9e04ca02f09dce20c6be8491a28e7be62ea76a5b75d064ae2599f3253da873ea",
-        "file_hash": "c433299c5164cdf2d59d2750afa3ca7db4e75934264c45aaa54f50964901ec44"
+        "file_hash": "be61ad1a3a9385a40468dd60534948ccc9353a6e82a086e91bc48b7f8958ffcf"
       },
       "deps": [
         {
@@ -143,7 +143,7 @@
         "lean_file": "lean/Mathema/NumberTheory/InfinitudePrimes.lean",
         "verified_at": null,
         "hash": "74e0dcb452e6f5855729b751f8bb75a8f7a0efd083bcdf831a866b0839385159",
-        "file_hash": "c433299c5164cdf2d59d2750afa3ca7db4e75934264c45aaa54f50964901ec44"
+        "file_hash": "be61ad1a3a9385a40468dd60534948ccc9353a6e82a086e91bc48b7f8958ffcf"
       },
       "deps": [
         {
@@ -185,10 +185,10 @@
     {
       "title": "Christian Goldbach, Lettera a Leonhard Euler (20 luglio 1730)",
       "citation": "Dimostrazione dell'infinità dei primi mediante i numeri di Fermat (pubblico dominio)",
-      "license_note": "Pubblico dominio → riformulato sotto CC-BY-SA-4.0"
+      "license_note": "Pubblico dominio → riformulato sotto CC-BY-NC-SA-4.0"
     }
   ],
-  "license": "CC-BY-SA-4.0",
+  "license": "CC-BY-NC-SA-4.0",
   "provenance": "human",
   "reviewed_by": [
     "Marco Razzano"

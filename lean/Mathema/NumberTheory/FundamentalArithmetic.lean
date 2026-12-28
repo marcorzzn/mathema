@@ -1,6 +1,6 @@
 /-
 Copyright (c) 2026 Marco Razzano. All rights reserved.
-Released under Apache 2.0 license.
+Released under the PolyForm Noncommercial License 1.0.0 as described in the file LICENSE-CODE.txt.
 MSC2020: 11A51 — Factorization; Fundamental Theorem of Arithmetic
 -/
 import Mathlib.Data.Nat.Prime.Basic

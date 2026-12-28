@@ -94,7 +94,7 @@ export interface MathemaNode {
   sources: SourceRef[];
   missing: string[];
   formalization_yaml?: FormalizationYaml;
-  license: "CC-BY-SA-4.0" | "Apache-2.0";
+  license: "CC-BY-NC-SA-4.0" | "PolyForm-Noncommercial-1.0.0";
   provenance: "human" | "ai-assisted" | "imported";
   reviewed_by: string[];
 }

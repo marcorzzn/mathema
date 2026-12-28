@@ -1,6 +1,6 @@
 /-
 Copyright (c) 2026 Marco Razzano. All rights reserved.
-Released under Apache 2.0 license.
+Released under the PolyForm Noncommercial License 1.0.0 as described in the file LICENSE-CODE.txt.
 MSC2020: 11J72 — Irrationality of √2
 -/
 import Mathlib.Data.Real.Irrational
